@@ -1,0 +1,52 @@
+/* ==========================================
+   WIDGETS GLOBALES (home + post-victoria Classic)
+   🔥 Racha de días + 🌑 Cuenta atrás diaria
+   ========================================== */
+.widgets-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 18px 0 28px;
+}
+
+.widget-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    color: var(--text-bright);
+    font-size: 0.95rem;
+    font-weight: 600;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.streak-num {
+    color: var(--accent);
+    font-weight: 900;
+}
+
+.daily-countdown {
+    color: var(--accent);
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 1px;
+}
+
+.next-shadow-line {
+    margin: 14px 0 0;
+    color: var(--text-bright);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    .widget-pill {
+        font-size: 0.85rem;
+        padding: 7px 13px;
+    }
+}

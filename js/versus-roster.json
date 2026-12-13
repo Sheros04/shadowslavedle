@@ -1,0 +1,91 @@
+{
+  "fighters": [
+    {
+      "id": "nephis",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "sunny",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "mordret",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "effie",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "kai",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "jet",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "cassie",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "morgan",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "nightwalker",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "ananke",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "anvil",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "ki-song",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "asterion",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "broken-sword",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "azarax",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "daeron",
+      "seed": 100,
+      "active": true
+    },
+    {
+      "id": "seishan",
+      "seed": 100,
+      "active": true
+    }
+  ],
+  "curatedPairs": [],
+  "curatedIds": []
+}

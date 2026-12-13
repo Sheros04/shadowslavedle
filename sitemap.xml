@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage EN -->
+  <url>
+    <loc>https://shadowslavedle.com/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/" />
+  </url>
+
+  <!-- Homepage ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/" />
+  </url>
+
+  <!-- Classic EN -->
+  <url>
+    <loc>https://shadowslavedle.com/classic</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/classic" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/classic" />
+  </url>
+
+  <!-- Classic ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/classic</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/classic" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/classic" />
+  </url>
+
+  <!-- True Name EN -->
+  <url>
+    <loc>https://shadowslavedle.com/trueName</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/trueName" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/trueName" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/trueName" />
+  </url>
+
+  <!-- True Name ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/trueName</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/trueName" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/trueName" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/trueName" />
+  </url>
+
+  <!-- Bestiary EN -->
+  <url>
+    <loc>https://shadowslavedle.com/bestiary</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/bestiary" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/bestiary" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/bestiary" />
+  </url>
+
+  <!-- Bestiary ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/bestiary</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/bestiary" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/bestiary" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/bestiary" />
+  </url>
+
+  <!-- Shadow Grid EN -->
+  <url>
+    <loc>https://shadowslavedle.com/ShadowGrid</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/ShadowGrid" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/ShadowGrid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/ShadowGrid" />
+  </url>
+
+  <!-- Shadow Grid ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/ShadowGrid</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/ShadowGrid" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/ShadowGrid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/ShadowGrid" />
+  </url>
+
+  <!-- Versus EN -->
+  <url>
+    <loc>https://shadowslavedle.com/versus</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/versus" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/versus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/versus" />
+  </url>
+
+  <!-- Versus ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/versus</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/versus" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/versus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/versus" />
+  </url>
+
+  <!-- Lore Database EN -->
+  <url>
+    <loc>https://shadowslavedle.com/lore</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/lore" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/lore" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/lore" />
+  </url>
+
+  <!-- Lore Database ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/lore</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/lore" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/lore" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/lore" />
+  </url>
+
+  <!-- Privacy Policy EN -->
+  <url>
+    <loc>https://shadowslavedle.com/privacy</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/privacy" />
+  </url>
+
+  <!-- Privacy Policy ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/privacy</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/privacy" />
+  </url>
+
+  <!-- Terms of Service EN -->
+  <url>
+    <loc>https://shadowslavedle.com/terms</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/terms" />
+  </url>
+
+  <!-- Terms of Service ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/terms</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/terms" />
+  </url>
+
+  <!-- About Us EN -->
+  <url>
+    <loc>https://shadowslavedle.com/about</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/about" />
+  </url>
+
+  <!-- About Us ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/about</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/about" />
+  </url>
+
+
+  <!-- True Names list EN -->
+  <url>
+    <loc>https://shadowslavedle.com/trueNames</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/trueNames" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/trueNames" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/trueNames" />
+  </url>
+
+  <!-- True Names list ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/trueNames</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/trueNames" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/trueNames" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/trueNames" />
+  </url>
+
+  <!-- FAQ EN -->
+  <url>
+    <loc>https://shadowslavedle.com/faq</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/faq" />
+  </url>
+
+  <!-- FAQ ES -->
+  <url>
+    <loc>https://shadowslavedle.com/es/faq</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shadowslavedle.com/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/faq" />
+  </url>
+
+</urlset>
+

@@ -1,0 +1,25 @@
+# Configuración local
+config.php
+.env
+.env.*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Imágenes locales (no se versionan: ver img/README.md)
+img/*
+!img/README.md
+
+# Node
+node_modules/
+
+# Temporales
+*.tmp
+*.bak
+*.log

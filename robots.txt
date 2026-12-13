@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api.php
+Disallow: /db.php
+
+Sitemap: https://shadowslavedle.com/sitemap.xml

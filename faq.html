@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="js/consent-default.js?v=1"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PLMM3H799Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-PLMM3H799Z');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-4857501675908972">
+
+    <title>Shadow Slave FAQ — Reset Time, Rules &amp; Streaks | Shadowslavedle</title>
+    <meta name="description"
+        content="When the daily Shadow Slave puzzles reset (00:00 UTC), how streaks and stats are saved, what each game mode asks you to guess, and where to read the lore.">
+    <meta name="keywords"
+        content="Shadowslavedle FAQ, Shadow Slave daily game, when does Shadow Slave dle reset, Shadow Slave wordle reset time, Shadow Slave game rules, Shadow Slave streaks, daily puzzle UTC">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://shadowslavedle.com/faq" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shadowslavedle">
+    <meta property="og:title" content="Shadow Slave FAQ — Reset Time, Rules &amp; Streaks">
+    <meta property="og:description" content="Everything about the daily Shadow Slave puzzles: reset time, streaks, rules for each mode and spoiler settings.">
+    <meta property="og:image" content="https://shadowslavedle.com/img/og/hub-en.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Shadowslavedle - daily Shadow Slave games">
+    <meta property="og:url" content="https://shadowslavedle.com/faq">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shadow Slave FAQ — Reset Time, Rules &amp; Streaks">
+    <meta name="twitter:description" content="Reset time, streaks, rules for every mode and spoiler settings, in one page.">
+    <meta name="twitter:image" content="https://shadowslavedle.com/img/og/hub-en.jpg">
+
+    <!-- Etiquetas SEO de Idioma -->
+    <link rel="alternate" hreflang="en" href="https://shadowslavedle.com/faq" />
+    <link rel="alternate" hreflang="es" href="https://shadowslavedle.com/es/faq" />
+    <link rel="alternate" hreflang="x-default" href="https://shadowslavedle.com/faq" />
+
+    <link rel="stylesheet" href="style.css?v=16">
+    <link rel="icon" type="image/png" href="img/icono.png?v=2">
+    <!-- PWA Settings -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#38bdf8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Shadowslavedle">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <link rel="preload" as="image" href="/img/fondo.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Shadowslavedle", "item": "https://shadowslavedle.com/" },
+            { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://shadowslavedle.com/faq" }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is Shadowslavedle?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Shadowslavedle is a free, fan-made daily deduction game based on the web novel Shadow Slave by Guiltythree. It has five modes: Classic, True Name, Bestiary, Shadow Grid and Versus." }
+            },
+            {
+                "@type": "Question",
+                "name": "When do the daily puzzles reset?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Every day at 00:00 UTC. That is midnight UTC, not local midnight: in Spain it is 01:00 in winter and 02:00 in summer." }
+            },
+            {
+                "@type": "Question",
+                "name": "Do I need an account to play?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. There are no accounts and no sign-up. Your stats, streaks and solved puzzles are stored locally in your browser with localStorage, so they survive as long as you do not clear your browsing data." }
+            },
+            {
+                "@type": "Question",
+                "name": "What happens to my streak if I miss a day?",
+                "acceptedAnswer": { "@type": "Answer", "text": "The streak resets to zero. It only counts consecutive days in which you solve at least one daily puzzle, and it is stored in localStorage under shadowslavedle_streak." }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I play yesterday's puzzle?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. Each mode has one puzzle per day and there is no archive, so once the day rolls over the previous puzzle is gone." }
+            },
+            {
+                "@type": "Question",
+                "name": "Do my results carry over between devices?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. Everything is local, so a phone and a laptop keep separate streaks unless you play on the same browser profile." }
+            },
+            {
+                "@type": "Question",
+                "name": "What do the colours mean in Classic mode?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Green means the attribute matches the hidden character exactly, yellow means it is close, and red means it is wrong. The four attributes are Gender, Race, Affiliation and Debut Volume." }
+            },
+            {
+                "@type": "Question",
+                "name": "How does the True Name mode work?",
+                "acceptedAnswer": { "@type": "Answer", "text": "The game shows a True Name and you have to type the character who bears it. You start with seven flames, an incorrect guess burns one, and the hint reveals the bearer's affiliation." }
+            },
+            {
+                "@type": "Question",
+                "name": "How does the Bestiary mode work?",
+                "acceptedAnswer": { "@type": "Answer", "text": "You read an excerpt describing a Nightmare Creature and guess two things: its Rank (Dormant to Unholy) and its Class (Beast to Titan). You have seven flames." }
+            },
+            {
+                "@type": "Question",
+                "name": "How does the Shadow Grid work?",
+                "acceptedAnswer": { "@type": "Answer", "text": "It is a 3x3 logic grid. Each cell has a row criterion and a column criterion, and you must pick a character who satisfies both. You have seven lives for the whole grid." }
+            },
+            {
+                "@type": "Question",
+                "name": "What is Versus mode?",
+                "acceptedAnswer": { "@type": "Answer", "text": "A daily duel between two Shadow Slave characters. You vote for the one you prefer and the result feeds a top-10 ranking of the most voted characters." }
+            },
+            {
+                "@type": "Question",
+                "name": "Are there spoilers?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. The character pool covers the novel up to the latest volumes, but Classic mode has a spoiler filter that limits the pool to the volume you are reading." }
+            },
+            {
+                "@type": "Question",
+                "name": "Where can I read the lore?",
+                "acceptedAnswer": { "@type": "Answer", "text": "The lore database covers the seven human ranks, the seven Nightmare Creature ranks and classes, the glossary and the True Names, with a separate full list of every True Name and the chapter where it is revealed." }
+            },
+            {
+                "@type": "Question",
+                "name": "Is this an official Shadow Slave game?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. Shadowslavedle is an unofficial fan project. Shadow Slave and all its characters, locations and terminology belong to Guiltythree and the publishers." }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I report a mistake or contact the site?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Write to Shadow@shadowslavedle.com with the character, creature or True Name you think is wrong and, if you can, the chapter that proves it." }
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Sidebar izquierdo -->
+    <div class="ad-sidebar ad-left">
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4857501675908972" crossorigin="anonymous"></script>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4857501675908972" data-ad-slot="5610502637" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <!-- Sidebar derecho -->
+    <div class="ad-sidebar ad-right">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4857501675908972" data-ad-slot="5610502637" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <div class="container">
+        <nav class="mode-menu" aria-label="Game modes">
+            <a href="/" style="font-weight: 900; letter-spacing: 0.5px;">Shadowslavedle</a>
+            <a href="classic">Classic</a>
+            <a href="trueName">True Name</a>
+            <a href="bestiary">Bestiary</a>
+            <a href="ShadowGrid">Shadow Grid</a>
+            <a href="versus">Versus</a>
+            <a href="lore">Lore Database</a>
+            <a href="/es/faq"
+                style="background: #2a2a35; border: 1px solid var(--accent); margin-left: auto;">🇪🇸 ES</a>
+        </nav>
+
+        <header>
+            <h1>Shadow Slave FAQ</h1>
+            <p class="subtitle">Reset time, streaks, rules for every mode and how to avoid spoilers.</p>
+        </header>
+
+        <section class="game-guide-section">
+            <h2>The games</h2>
+
+            <div class="faq-item">
+                <strong>What is Shadowslavedle?</strong>
+                Shadowslavedle is a free, fan-made daily deduction game based on the web novel <em>Shadow Slave</em> by
+                Guiltythree. It has five modes: <a href="classic" style="color: var(--accent);">Classic</a>,
+                <a href="trueName" style="color: var(--accent);">True Name</a>,
+                <a href="bestiary" style="color: var(--accent);">Bestiary</a>,
+                <a href="ShadowGrid" style="color: var(--accent);">Shadow Grid</a> and
+                <a href="versus" style="color: var(--accent);">Versus</a>.
+            </div>
+            <div class="faq-item">
+                <strong>Do I need an account to play?</strong>
+                No. There are no accounts and no sign-up. Your stats, streaks and solved puzzles are stored locally in
+                your browser with localStorage, so they survive as long as you do not clear your browsing data.
+            </div>
+            <div class="faq-item">
+                <strong>Is this an official Shadow Slave game?</strong>
+                No. Shadowslavedle is an unofficial fan project, made out of love for the universe Guiltythree built.
+                Shadow Slave and all its characters, locations and terminology belong to their original creator and
+                publishers.
+            </div>
+
+            <h2>Reset time, streaks and stats</h2>
+
+            <div class="faq-item">
+                <strong>When do the daily puzzles reset?</strong>
+                Every day at <strong>00:00 UTC</strong>. That is midnight UTC, not local midnight: in Spain it is 01:00
+                in winter and 02:00 in summer, and in Brazil it is 21:00 the evening before.
+            </div>
+            <div class="faq-item">
+                <strong>What happens to my streak if I miss a day?</strong>
+                The streak resets to zero. It only counts consecutive days in which you solve at least one daily puzzle,
+                and it is stored in localStorage under <code>shadowslavedle_streak</code>.
+            </div>
+            <div class="faq-item">
+                <strong>Can I play yesterday's puzzle?</strong>
+                No. Each mode has one puzzle per day and there is no archive, so once the day rolls over the previous
+                puzzle is gone.
+            </div>
+            <div class="faq-item">
+                <strong>Do my results carry over between devices?</strong>
+                No. Everything is local, so a phone and a laptop keep separate streaks unless you play on the same
+                browser profile.
+            </div>
+
+            <h2>Rules for each mode</h2>
+
+            <div class="faq-item">
+                <strong>What do the colours mean in Classic mode?</strong>
+                <strong style="color: #4ade80;">Green</strong> means the attribute matches the hidden character exactly,
+                <strong style="color: #fbbf24;">yellow</strong> means it is close, and
+                <strong style="color: #f87171;">red</strong> means it is wrong. The four attributes are Gender, Race,
+                Affiliation and Debut Volume. There is no attempt limit.
+            </div>
+            <div class="faq-item">
+                <strong>How does the True Name mode work?</strong>
+                The game shows a True Name and you have to type the character who bears it. You start with seven flames,
+                an incorrect guess burns one, and the hint reveals the bearer's affiliation. The
+                <a href="trueNames" style="color: var(--accent);">full list of True Names</a> is on its own page if
+                you want to study first.
+            </div>
+            <div class="faq-item">
+                <strong>How does the Bestiary mode work?</strong>
+                You read an excerpt describing a Nightmare Creature and guess two things: its <strong>Rank</strong>
+                (Dormant to Unholy) and its <strong>Class</strong> (Beast to Titan). You have seven flames. The
+                <a href="bestiary" style="color: var(--accent);">ranks and classes tables</a> explain what each one
+                means.
+            </div>
+            <div class="faq-item">
+                <strong>How does the Shadow Grid work?</strong>
+                It is a 3x3 logic grid. Each cell has a row criterion and a column criterion, and you must pick a
+                character who satisfies both. You have seven lives for the whole grid, so a wrong pick costs you a life
+                rather than a single cell.
+            </div>
+            <div class="faq-item">
+                <strong>What is Versus mode?</strong>
+                A daily duel between two Shadow Slave characters. You vote for the one you prefer and the result feeds a
+                top-10 ranking of the most voted characters. It is a popularity contest, not a power-level ranking.
+            </div>
+
+            <h2>Lore, spoilers and corrections</h2>
+
+            <div class="faq-item">
+                <strong>Are there spoilers?</strong>
+                Yes. The character pool covers the novel up to the latest volumes, but Classic mode has a
+                <strong>spoiler filter</strong> that limits the pool to the volume you are reading. The lore pages carry
+                their own warnings.
+            </div>
+            <div class="faq-item">
+                <strong>Where can I read the lore?</strong>
+                The <a href="lore" style="color: var(--accent);">lore database</a> covers the seven human ranks, the
+                seven Nightmare Creature ranks and classes, the glossary and the True Names. There is also a
+                <a href="trueNames" style="color: var(--accent);">full True Names list</a> with the chapter where
+                each one is revealed.
+            </div>
+            <div class="faq-item">
+                <strong>How do I report a mistake or contact the site?</strong>
+                Write to <strong>Shadow@shadowslavedle.com</strong> with the character, creature or True Name you think
+                is wrong and, if you can, the chapter that proves it.
+            </div>
+
+            <div class="lore-cta">
+                <p><strong>Ready to play?</strong> Five daily puzzles, no account needed.</p>
+                <a href="/">Start with Classic →</a>
+            </div>
+        </section>
+    </div>
+
+    <div class="credits">Background Art by <strong>Unknown</strong></div>
+
+    <script src="js/global-footer.js?v=13"></script>
+</body>
+
+</html>

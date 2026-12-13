@@ -1,0 +1,10 @@
+# Normaliza finales de línea a LF (el servidor es Linux)
+* text=auto eol=lf
+
+# Binarios — no tocar
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.gif binary

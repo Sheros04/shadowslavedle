@@ -1,0 +1,31 @@
+# ============================================================
+#  Shadowslavedle — URLs sin extension .html
+#  /lore        -> sirve lore.html  (reescritura interna)
+#  /lore.html   -> 301 a /lore     (URL vieja, se conserva el SEO)
+# ============================================================
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # --- 1) Redirecciones 301: quitar .html de la URL publica ---
+
+    # /index.html  ->  /
+    RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+    RewriteRule ^ / [R=301,L]
+
+    # /es/index.html  ->  /es/
+    RewriteCond %{THE_REQUEST} \s/+(.+)/index\.html[\s?] [NC]
+    RewriteRule ^ /%1/ [R=301,L]
+
+    # /pagina.html  ->  /pagina
+    RewriteCond %{THE_REQUEST} \s/+(.+)\.html[\s?] [NC]
+    RewriteRule ^ /%1 [R=301,L,NE]
+
+    # --- 2) Reescritura interna: /pagina se sirve desde pagina.html ---
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.html -f
+    RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
